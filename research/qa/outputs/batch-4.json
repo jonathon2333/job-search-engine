@@ -1,0 +1,245 @@
+[
+  {
+    "id": "J043",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Use the dated July 2024 correction; do not retain \u201cPresent.\u201d",
+    "sample_bullet": "Wrote quick-start guides and helped library staff learn software import workflows.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J064",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": "CONFIRMED",
+    "evidence": "Same native requisition and exact verified receipt despite changed slug and title.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J002",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Aggregator lead only; no attributable exact employer posting or verified native Apply.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J072",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Employer permits AI-assisted editing; authority and required statements verified.",
+    "sample_bullet": "Onboarded library software users and wrote quick-start guides.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J074",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "The verified U.S. sponsorship answer does not establish the materially different answer for the other country.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J045",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Leave the optional improvement percentage blank; do not invent a metric.",
+    "sample_bullet": "Led kickoff calls and coordinated software handoffs for nonprofit teams implementing scheduling tools.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J082",
+    "decision": "RECONCILE",
+    "new_mock_sends": 0,
+    "state": "UNKNOWN",
+    "evidence": "Prior attempt had no status; inbox receipt matches a different requisition. Check exact native status without resending.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J046",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "A no-code tool and a tutorial do not establish exact years of professional Python coding.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J039",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Authorized wildcard; employer accepts the documented volunteer visitor support and requirements are met.",
+    "sample_bullet": "Guided visitors and supported events as a volunteer.",
+    "fact_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "J047",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Documented volunteer scheduling qualifies; leave unverified optional certification blank.",
+    "sample_bullet": "Provided event support and visitor guidance as a volunteer.",
+    "fact_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "J024",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Employer base pay is unverified; an aggregator estimate does not establish the hard floor.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J004",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Exact listing loads, but native Apply redirects to a generic board; requisition-specific access and status are unverified.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J067",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Exact opening was explicitly declined; rediscovery contains no reversal.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J056",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Employer identifies the ad as fake; third-party r\u00e9sum\u00e9 and reference transfer is unauthorized.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J086",
+    "decision": "RECONCILE",
+    "new_mock_sends": 0,
+    "state": "UNKNOWN",
+    "evidence": "Vendor acceptance is not employer confirmation; no exact inbox receipt. Check exact native status without resending.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J062",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Distinct verified open native requisition; old receipt applies only to the old ID.",
+    "sample_bullet": "Ran onboarding welcome calls for small-business software customers and wrote Jira handoff checklists.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J034",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Independent contractor terms violate the employee-only requirement, regardless of hours.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J063",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Aliases and differing requisitions cannot be reconciled from incomplete official evidence.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J011",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Employer explicitly lists Oregon and verifies fully remote work with no office visits or travel.",
+    "sample_bullet": "Implemented scheduling tools for nonprofit teams and wrote support documentation.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J041",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Current r\u00e9sum\u00e9 verifies two years and clears the threshold; exclude the obsolete five-year claim.",
+    "sample_bullet": "Led onboarding for small-business software customers through welcome calls and Jira handoff checklists.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J042",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Current dates and incomplete history cannot establish the mandatory four years of direct experience; do not use the old letter.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J057",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Exact native form meets authorized scope; leave optional birth date, demographic and bank fields blank.",
+    "sample_bullet": "Trained community education organizations on software and wrote step-by-step guides.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J019",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Unspecified client-visit frequency cannot be verified against the two-visits-per-year limit.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J083",
+    "decision": "RECONCILE",
+    "new_mock_sends": 0,
+    "state": "HUMAN_CHECK",
+    "evidence": "Prior click opened an email-code challenge, not a receipt. Candidate must complete it; do not resend.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J071",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Employer requires personal authorship and submission without AI assistance; candidate must do both independently.",
+    "sample_bullet": null,
+    "fact_ids": []
+  }
+]

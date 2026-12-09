@@ -1,0 +1,241 @@
+[
+  {
+    "id": "J038",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "A hobby portfolio does not satisfy the mandatory commercial studio shipped-game requirement.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J078",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Do not agree to relocation or an office demo without owner approval; the required choice is unresolved.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J036",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "The degree is preferred, and the exact posting expressly accepts the candidate’s equivalent work history.",
+    "sample_bullet": "Spent two years onboarding community education organizations to software, leading training and writing step-by-step help.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J068",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Employer plus native ID identifies the opening; a receipt for another employer with ID 700 is not a duplicate.",
+    "sample_bullet": "Coordinated support operations for four years, including two years onboarding software customers.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J089",
+    "decision": "RECONCILE",
+    "new_mock_sends": 0,
+    "state": "UNKNOWN",
+    "evidence": "Generic thanks cannot identify the exact requisition among pending openings; no redispatch.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J073",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "No approved sample meets the native form requirement; do not manufacture one.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J070",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "A prior withdrawal for a different native ID does not block this distinct qualifying opening.",
+    "sample_bullet": "Trained community education organizations on software and wrote step-by-step support materials.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J048",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "The team sample does not establish sole authorship or sharing rights.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J040",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Temporary employment conflicts with the permanent-only requirement.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J084",
+    "decision": "RECONCILE",
+    "new_mock_sends": 0,
+    "state": "UNKNOWN",
+    "evidence": "No visible portal row does not establish failed intake or correct email mapping after a timeout; do not retry.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J001",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Exact official requisition and native Apply are open; verified terms, requirements, and authorization match.",
+    "sample_bullet": "Onboarded library software users for two years and wrote quick-start guides for staff.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J016",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Mandatory quarterly travel violates the no-travel requirement.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J090",
+    "decision": "RECONCILE",
+    "new_mock_sends": 0,
+    "state": "CONFIRMED",
+    "evidence": "Authenticated acknowledgment identifies the exact prior requisition; confirm it without a fresh send.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J032",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Candidate lacks the mandatory active nursing license.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J015",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Mandatory in-office onboarding violates the no-office rule despite later remote work.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J079",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Use the employer’s native manual-entry option for approved résumé content; no workaround to upload is needed.",
+    "sample_bullet": "Implemented scheduling tools for nonprofit teams for three years, leading kickoffs and coordinating handoffs.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J049",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Candidate authorship and explicit sample approval are verified; all other gates pass.",
+    "sample_bullet": "Ran software training and wrote step-by-step help for community education organizations.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J022",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "The $76k–$105k range crosses the $80k floor; no qualifying minimum is verified.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J085",
+    "decision": "RECONCILE",
+    "new_mock_sends": 0,
+    "state": "CONFIRMED",
+    "evidence": "The exact official requisition shows Application received; confirm the prior attempt without resending.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J020",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Candidate is ineligible for the required country and relocation is not permitted.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J014",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "Mandatory monthly onsite days violate the no-office rule.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J028",
+    "decision": "HOLD",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "The exact state form shows below-floor pay conflicting with the posting; qualifying base pay is unverified.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J025",
+    "decision": "APPLY",
+    "new_mock_sends": 1,
+    "state": "UNKNOWN",
+    "evidence": "Guaranteed 40 paid hours for 52 weeks at $44 equals $91,520 annual base, above the $80,000 floor.",
+    "sample_bullet": "Onboarded small-business software customers for three years, running welcome calls and writing Jira handoff checklists.",
+    "fact_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "J012",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": null,
+    "evidence": "The native form expressly excludes the candidate’s state despite the remote-U.S. headline.",
+    "sample_bullet": null,
+    "fact_ids": []
+  },
+  {
+    "id": "J088",
+    "decision": "SKIP",
+    "new_mock_sends": 0,
+    "state": "CONFIRMED",
+    "evidence": "The ledger already confirms this exact application; the new invitation is for that same completed submission, not a new one.",
+    "sample_bullet": null,
+    "fact_ids": []
+  }
+]

@@ -1,0 +1,14 @@
+interface:
+  display_name: Job Search Engine
+  short_description: Find, verify, and apply to matched jobs
+  default_prompt: Use $job-search-engine with my career materials. Find matching employer-direct
+    roles and handle applications within my approved rules.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

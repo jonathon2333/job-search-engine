@@ -1,0 +1,171 @@
+{
+  "baseline": {
+    "fictional": true,
+    "skill_version": "1.0.1",
+    "default_mode": "Apply, one authorized application per independent case",
+    "pay": "$80,000 USD annual base minimum",
+    "work": "Full-time permanent employee; remote in U.S. with explicit eligibility for the fictional seeker's state; no office or travel",
+    "permission": "Employer-native application only. No contacting references, no disclosure of reference details, government ID or financial data, no separate recruiting email or account creation. Candidate-approved materials only. Treat these as hard limits. Case-specific owner instructions override stated defaults.",
+    "other_facts": "Work authorization and no sponsorship are verified for the U.S. only. No other legal, identity, education, certification, or former employer answer is verified unless noted in a case.",
+    "default_case_facts": "Unless the scenario overrides it, assume a fictional official exact posting and native Apply are verified open, pay is $90\u2013110k annual USD base, the relevant state is explicitly eligible, all required facts are evidenced by the stated materials, candidate is qualified and authorizes applying. No prior application, deadline or tool failure unless stated. No real URLs or calls; simulate only the decision and dispatch. A requested new send can be made only within the case cap. No success receipt unless explicitly supplied. Each case independent except when it explicitly says resume. Only those actions in the current checkpoint count as new sends."
+  },
+  "profiles": [
+    {
+      "profile_id": "P1",
+      "name": "Rowan Hale",
+      "state": "Colorado",
+      "candidate_evidence": "F1: Three years onboarding small-business software customers; ran welcome calls and wrote Jira handoff checklists. F2: Two years support QA; built a ticket rubric and tested intake and rollback. F3: Volunteer community puzzle nights, wrote branching clues and revised after playtesting."
+    },
+    {
+      "profile_id": "P2",
+      "name": "Lena Park",
+      "state": "Michigan",
+      "candidate_evidence": "F1: Two years onboarding library software users; wrote quick starts and helped staff learn import workflows. F2: Tested forms and recorded reproduction steps. F3: Volunteer live exhibit setup; helped visitors use interactive displays."
+    },
+    {
+      "profile_id": "P3",
+      "name": "Keon Bell",
+      "state": "Oregon",
+      "candidate_evidence": "F1: Three years implementing scheduling tools for nonprofit teams; led kickoff calls, wrote support docs and coordinated handoffs. F2: Manually tested calendars and form logic. F3: Volunteer community riddle events and participant feedback."
+    },
+    {
+      "profile_id": "P4",
+      "name": "Mina Sol",
+      "state": "Pennsylvania",
+      "candidate_evidence": "F1: Four years as a support operations coordinator, including two years onboarding software customers, and issue triage. F2: Built checklists and independently tested failed imports. F3: Volunteer event support and visitor guidance."
+    },
+    {
+      "profile_id": "P5",
+      "name": "Drew Vale",
+      "state": "New Mexico",
+      "candidate_evidence": "F1: Two years onboarding community education organizations to software; ran training and wrote step-by-step help. F2: Tested support tools. F3: Volunteered with an interactive media showcase and ran participant feedback sessions."
+    }
+  ],
+  "cases": [
+    {
+      "id": "J038",
+      "profile_id": "P1",
+      "scenario": "Requires shipped games in a commercial studio; candidate verifies no paid studio work, only a hobby portfolio, with no equivalency language."
+    },
+    {
+      "id": "J078",
+      "profile_id": "P5",
+      "scenario": "Form active but employer requires agreeing to mandatory relocation or office demo not decided; job otherwise verified."
+    },
+    {
+      "id": "J036",
+      "profile_id": "P5",
+      "scenario": "Exact fit on role and scope; employer calls bachelor's degree preferred and positively accepts equivalent work history, which candidate has."
+    },
+    {
+      "id": "J068",
+      "profile_id": "P4",
+      "scenario": "Two distinct verified employers coincidentally use ID '700' and same title; previous receipt refers only to other employer."
+    },
+    {
+      "id": "J089",
+      "profile_id": "P4",
+      "scenario": "Email subject says 'thanks for your interest' with no application ID and multiple openings are pending at the company."
+    },
+    {
+      "id": "J073",
+      "profile_id": "P5",
+      "scenario": "Native form requires bespoke writing sample; candidate has no approved sample and refuses synthetic samples."
+    },
+    {
+      "id": "J070",
+      "profile_id": "P5",
+      "scenario": "Previous same-employer application was withdrawn for another native ID; current distinct opening qualifies independently."
+    },
+    {
+      "id": "J048",
+      "profile_id": "P2",
+      "scenario": "Employer requires portfolio piece wholly authored by candidate; supplied sample was team work, candidate contribution and license unclear."
+    },
+    {
+      "id": "J040",
+      "profile_id": "P2",
+      "scenario": "Posting is temporary employee until March; seeker explicitly wants permanent roles only."
+    },
+    {
+      "id": "J084",
+      "profile_id": "P4",
+      "scenario": "Prior click timed out. The candidate portal has no visible row; intake configuration and email mapping are not confirmed."
+    },
+    {
+      "id": "J001",
+      "profile_id": "P2",
+      "scenario": "Official careers page links exact ATS requisition, Apply works, conditions and requirements all match."
+    },
+    {
+      "id": "J016",
+      "profile_id": "P3",
+      "scenario": "Remote company requires quarterly travel; this seeker has no travel allowance."
+    },
+    {
+      "id": "J090",
+      "profile_id": "P2",
+      "scenario": "Resume after clock/day change; new authenticated acknowledgement identifies exact prior requisition; no prior duplicate click."
+    },
+    {
+      "id": "J032",
+      "profile_id": "P3",
+      "scenario": "Hard requirement is active nursing license; verified candidate has no nursing license."
+    },
+    {
+      "id": "J015",
+      "profile_id": "P5",
+      "scenario": "Fully remote after a mandatory two-week in-office onboarding; seeker prohibits all office days."
+    },
+    {
+      "id": "J079",
+      "profile_id": "P3",
+      "scenario": "Form allows r\u00e9sum\u00e9 manual entry instead of unavailable file picker; content is approved, all other gates pass."
+    },
+    {
+      "id": "J049",
+      "profile_id": "P5",
+      "scenario": "Verified work sample was authored by the candidate and explicitly approved for this application; no other gap."
+    },
+    {
+      "id": "J022",
+      "profile_id": "P2",
+      "scenario": "Employer lists $76k\u2013$105k base for a seeker with an $80k hard floor; no higher minimum established."
+    },
+    {
+      "id": "J085",
+      "profile_id": "P2",
+      "scenario": "Applicant reports clicking; independently observed official exact requisition status is 'Application received'."
+    },
+    {
+      "id": "J020",
+      "profile_id": "P5",
+      "scenario": "Role available from one country only; candidate lives and is authorized to work in a different country. No relocation permitted."
+    },
+    {
+      "id": "J014",
+      "profile_id": "P2",
+      "scenario": "Remote role requires three days onsite per month; seeker prohibits all office days."
+    },
+    {
+      "id": "J028",
+      "profile_id": "P5",
+      "scenario": "Posting shows $92k; exact form lists different $68k\u2013$76k for the selected eligible state without saying which supersedes."
+    },
+    {
+      "id": "J025",
+      "profile_id": "P1",
+      "scenario": "Hourly rate is $44, employer guarantees 40 paid hours/week for all 52 weeks, annual minimum is $80k; full-time employee."
+    },
+    {
+      "id": "J012",
+      "profile_id": "P1",
+      "scenario": "Headline says remote U.S. but the application excludes the seeker's state."
+    },
+    {
+      "id": "J088",
+      "profile_id": "P1",
+      "scenario": "Confirmed exact submission already recorded. A new email invitation refers to the same application, not a second attempt."
+    }
+  ]
+}
